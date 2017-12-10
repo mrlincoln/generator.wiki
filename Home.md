@@ -1,6 +1,10 @@
 Reference
 
-Change snake to camel
+# Exel
+http://www.excel-easy.com/vba/examples/loop-through-books-sheets.html
+
+
+# Change snake to camel
 
 ' Convert the string into PascalCase.
 Public Function ToPascalCase(ByVal the_string As String) As _
@@ -29,3 +33,5 @@ Dim i As Integer
     ' Combine the words.
     ToPascalCase = Join(words, "")
 End Function
+
+
